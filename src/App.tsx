@@ -31,7 +31,8 @@ function App() {
       <TextInput onTextChange={(text) => {
         setCount(text.length)
         setWordCount(text.trim().split(/\s+/).length)
-        setReadingTime(Math.ceil(text.trim().split(/\s+/).length / 50)) // Assuming 200 WPM reading speed
+        // Assuming average reading speed of 50 words per minute
+        setReadingTime(Math.ceil(text.trim().split(/\s+/).length / 50)) 
       }} />
 
       <br /><br />
