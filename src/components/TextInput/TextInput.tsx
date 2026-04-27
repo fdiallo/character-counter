@@ -1,6 +1,10 @@
 import type { TextInputProps } from "../../types";
 
-
+/**
+ *  TextInput Component - A controlled textarea input for user text entry
+ *  - Accepts onTextChange callback to update parent component with current text
+ *  - Optional placeholder and initial value props for customization      
+ */
 export const TextInput: React.FC<TextInputProps> = ({
   onTextChange,
   placeholder = 'Start typing...',
@@ -13,7 +17,7 @@ export const TextInput: React.FC<TextInputProps> = ({
         placeholder={placeholder}
         defaultValue={initialValue}
         onChange={(e) => onTextChange(e.target.value)}
-        rows={6}
+        rows={5}
       />
     </div>
   );
